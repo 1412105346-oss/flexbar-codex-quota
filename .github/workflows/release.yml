@@ -17,4 +17,6 @@ jobs:
           cd local.codex.quota.plugin
           zip -qr ../local.codex.quota.flexplugin manifest.json backend resources ui
           cd ..
-          gh release create v1.0.1 local.codex.quota.flexplugin --target "$GITHUB_SHA" --title "v1.0.1" --notes "macOS · 在 FlexDesigner 按键库中导入下方 .flexplugin 文件。安装教程和效果图见仓库首页。"
+          node --check local.codex.quota.plugin/backend/plugin.cjs
+          echo "c92f5f7ca2b0223198e88716d3a3d6518f93bd97f7af8715020cbd9c01dc1fde  local.codex.quota.plugin/backend/plugin.cjs" | sha256sum -c -
+          gh release upload v1.0.1 local.codex.quota.flexplugin --clobber
