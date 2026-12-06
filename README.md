@@ -18,7 +18,7 @@
 
 ## 组合为 Codex 面板
 
-![FlexDesigner 导出的按键布局](device.png)
+![按实际布局绘制的运行示例，额度和模型为示例值](device.png)
 
 先装 [Codex Power](https://github.com/1412105346-oss/flexbar-codex-power/releases/latest) 和 [Codex Quota](https://github.com/1412105346-oss/flexbar-codex-quota/releases/latest)。在 FlexDesigner 中进入目标位置，用「文件 → 导入页面」选择 Codex.flexpage，检查打开应用、语音和发送键是否符合自己的快捷键，再保存并上传。按住说话需要本机语音输入支持，发送前请检查输入焦点。只想看状态也可以单独拖入按键。
 
